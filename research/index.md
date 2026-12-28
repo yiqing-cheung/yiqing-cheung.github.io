@@ -35,6 +35,7 @@ permalink: /research/
             <a id="nymex-pgm-spread" class="tree-link level-3" href="/research/reports/nymex_spread.html" data-report="/research/reports/nymex_spread.html" data-title="1.4.1 NYMEX 铂金月差">1.4.1 NYMEX 铂金月差</a>
             <a id="gfex-platinum-spread" class="tree-link level-3" href="/research/reports/pt_spread.html" data-report="/research/reports/pt_spread.html" data-title="1.4.2 广期所铂金月差">1.4.2 广期所铂金月差</a>
             <a id="gfex-palladium-spread" class="tree-link level-3" href="/research/reports/pd_spread.html" data-report="/research/reports/pd_spread.html" data-title="1.4.3 广期所钯金月差">1.4.3 广期所钯金月差</a>
+            <a id="nymex-palladium-spread" class="tree-link level-3" href="/research/reports/nymex_pa_spread.html" data-report="/research/reports/nymex_pa_spread.html" data-title="1.4.4 NYMEX 钯金月差">1.4.4 NYMEX 钯金月差</a>
           </div>
           <button class="tree-toggle level-2" type="button" data-tree-toggle aria-expanded="true" aria-controls="pgm-reports-tree"><span class="tree-caret" aria-hidden="true"></span><span>1.5 报告</span></button>
           <div id="pgm-reports-tree" class="tree-branch nested">
